@@ -23,7 +23,7 @@ Add to your `~/.config/nvim/lua/plugins/gpt-sidebar.lua`:
 ```lua
 return {
   {
-    dir = "~/Desktop/trying_lua/gpt-sidebar.nvim",
+    dir = "{directory where the modules are saved}",
     config = function()
       require("gpt-sidebar").setup()
     end,
@@ -37,7 +37,7 @@ Or add to your main config file:
 require("lazy").setup({
   -- ... other plugins ...
   {
-    dir = "~/Desktop/trying_lua/gpt-sidebar.nvim",
+    dir = "{directory where the modules are saved}".
     config = function()
       require("gpt-sidebar").setup()
     end,
@@ -51,7 +51,7 @@ Add to `~/.config/nvim/init.lua`:
 
 ```lua
 -- Add the plugin to runtime path
-vim.opt.runtimepath:append("~/Desktop/trying_lua/gpt-sidebar.nvim")
+vim.opt.runtimepath:append("{directory where the modules are saved}")
 
 -- Setup the plugin
 require("gpt-sidebar").setup()
@@ -108,7 +108,7 @@ require("gpt-sidebar").setup({
 ### "Bridge script not found"
 Make sure you're using the full path in your config:
 ```lua
-dir = vim.fn.expand("~/Desktop/trying_lua/gpt-sidebar.nvim")
+dir = vim.fn.expand("{directory where the modules are saved}")
 ```
 
 ### "Playwright not installed"
