@@ -58,7 +58,7 @@ Using [lazy.nvim](https://github.com/folke/lazy.nvim):
 ```lua
 {
   "gpt-sidebar.nvim",
-  dir = "~/Desktop/trying_lua/gpt-sidebar.nvim",
+  dir = "{directory where the modules are saved}",
   config = function()
     require("gpt-sidebar").setup({
       -- Optional configuration
@@ -75,7 +75,7 @@ Using [packer.nvim](https://github.com/wbthomason/packer.nvim):
 
 ```lua
 use {
-  "~/Desktop/trying_lua/gpt-sidebar.nvim",
+"{directory where the modules are saved}"
   config = function()
     require("gpt-sidebar").setup()
   end,
@@ -86,7 +86,7 @@ use {
 
 ```bash
 # Install Python dependencies
-cd ~/Desktop/trying_lua/gpt-sidebar.nvim
+cd "{directory where the modules are saved}"
 pip install -r requirements.txt
 
 # Install Playwright browsers
